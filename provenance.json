@@ -1,0 +1,50 @@
+{
+  "schema": "fieldwork/example-provenance/1",
+  "retrieved": "2026-12-25",
+  "title": "Leptospirosis in Sri Lanka: which febrile patients had it?",
+  "source": {
+    "dataset": "Demographic, exposure, clinical, biochemical and diagnostic data of febrile patients recruited for the largest field study on leptospirosis in Sri Lanka",
+    "contributor": "Agampodi, Suneth (Rajarata University of Sri Lanka)",
+    "version": 4,
+    "published": "2022-05-31",
+    "doi": "10.17632/zmxmp42g9p.4",
+    "page": "https://data.mendeley.com/datasets/zmxmp42g9p/4",
+    "archive": "zmxmp42g9p-4.zip",
+    "archiveBytes": 909527,
+    "archiveSha256": "400580749e9854bba7d2f4d2d44b68200b6446ea0e3ae48d48e3532335156b5d",
+    "retrievedHow": "Downloaded by hand in a browser: the file links answer automated clients with a challenge page"
+  },
+  "publishedIn": "Warnasekara J, Srimantha S, Kappagoda C, Jayasundara D, Senevirathna I, Matthias M, Agampodi S, Vinetz JM. Diagnostic method-based underestimation of leptospirosis in clinical and research settings; an experience from a large prospective study in a high endemic setting. PLoS Neglected Tropical Diseases 2022;16(4):e0010331. doi:10.1371/journal.pntd.0010331. CC BY 4.0.",
+  "licence": "CC-BY-4.0, as the dataset is published. LICENSE (CC0) covers this repository's own files, not the data.",
+  "files": {
+    "data/leptospirosis_clinical_data.csv": {
+      "from": "Leptospirosis clinical data.csv in the archive, byte for byte",
+      "bytes": 3841240,
+      "sha256": "8f15e42cf808f6c342b868995633eedac86a7648cc73f553c852191424e7e880",
+      "rows": 1734,
+      "columns": 806,
+      "blankCells": "124,664 cells hold a single space; no cell is empty"
+    },
+    "source/Leptospirosis clinical data.sav": {
+      "from": "the archive, byte for byte",
+      "bytes": 2367362,
+      "sha256": "49e9a15efc197e8ac9de108c9ba3509d5917976f3b392063b7409eabad38b3a1"
+    },
+    "source/Code book for csv data.xls": {
+      "from": "the archive, byte for byte",
+      "bytes": 134656,
+      "sha256": "996c7edc02ebfb0ecc22112c3d7d84c1c6a1e05adb81faa7f4006d0454c30c1a"
+    },
+    "data/leptospirosis_dictionary.csv": {
+      "from": "scripts/dictionary.py, run with python3 -I, reading the SPSS file's variable and value labels",
+      "rows": 806,
+      "sha256": "316a6e40b7eeb6c6e992465e1b7252f84fd4a70384b5fd7fb95043d4d670e14c"
+    }
+  },
+  "caseDefinition": "As the paper's Methods state it: qPCR confirmed in any specimen, Leptospira grown in culture, or MAT positive -- one titre of 1/400 or more, or, in paired samples, seroconversion or a four-fold rise. The paper's Table 1 (an image) was not read.",
+  "limits": [
+    "The codes 99 for qPCR and blank for a MAT titre carry no label in the SPSS file; they are read as not done and not measured.",
+    "The definition as written agrees with the study's Final for 1,726 of 1,734 patients; 5 confirmed by the study have no positive test in the file, and 3 not confirmed have a follow-up titre of 1/50 after a blank or 0 acute titre.",
+    "The paper describes qPCR on whole blood, urine and cultures; the file also holds serum and follow-up urine qPCR, which the definition counts."
+  ]
+}

@@ -1,0 +1,35 @@
+Leptospirosis in Sri Lanka: which febrile patients had it?
+==========================================================
+
+Source:   Agampodi S. Demographic, exposure, clinical, biochemical and
+          diagnostic data of febrile patients recruited for the largest
+          field study on leptospirosis in Sri Lanka. Mendeley Data,
+          version 4, published 31 May 2022. doi:10.17632/zmxmp42g9p.4
+          https://data.mendeley.com/datasets/zmxmp42g9p/4
+          Rajarata University of Sri Lanka.
+          Retrieved 2026-12-25 as the dataset's archive, zmxmp42g9p-4.zip
+          (909,527 bytes, sha256
+          400580749e9854bba7d2f4d2d44b68200b6446ea0e3ae48d48e3532335156b5d).
+
+Paper:    Warnasekara J, Srimantha S, Kappagoda C, Jayasundara D,
+          Senevirathna I, Matthias M, Agampodi S, Vinetz JM. Diagnostic
+          method-based underestimation of leptospirosis in clinical and
+          research settings; an experience from a large prospective study
+          in a high endemic setting. PLoS Neglected Tropical Diseases
+          2022;16(4):e0010331. doi:10.1371/journal.pntd.0010331
+
+Terms:    The data are licensed under the Creative Commons Attribution 4.0
+          International licence (CC BY 4.0),
+          https://creativecommons.org/licenses/by/4.0/
+          It covers data/leptospirosis_clinical_data.csv,
+          source/Leptospirosis clinical data.sav and
+          source/Code book for csv data.xls. The LICENSE file (CC0) covers
+          this repository's own files -- the script, the data dictionary
+          and the documentation -- and NOT the data.
+
+Changed:  Nothing in the data. data/leptospirosis_clinical_data.csv is the
+          archive's "Leptospirosis clinical data.csv", byte for byte, renamed.
+          The SPSS file and the code book are kept as published.
+          data/leptospirosis_dictionary.csv is new: scripts/dictionary.py
+          reads the label of each variable, and of its codes, from the SPSS
+          file, and writes one row per column of the CSV.
