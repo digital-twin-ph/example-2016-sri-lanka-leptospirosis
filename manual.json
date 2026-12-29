@@ -15,7 +15,7 @@
         {"add": "table_input", "as": "patients"},
         {"select": "patients"},
         {"click": "#configure-step", "label": "Configure…", "opens": "Tabular data"},
-        {"file": "table-file", "label": "CSV, Excel, Stata, Parquet or PSMSL file (up to 40 MB, 250,000 rows)", "path": "data/leptospirosis_clinical_data.csv", "dialog": "Tabular data"},
+        {"file": "table-file", "label": "CSV, Excel, Stata, Parquet or PSMSL file", "path": "data/leptospirosis_clinical_data.csv", "dialog": "Tabular data"},
         {"file": "table-dictionary-file", "label": "Its data dictionary, if it has one: CSV, Excel or Stata, one row per variable", "path": "data/leptospirosis_dictionary.csv", "dialog": "Tabular data"},
         {"choose": "table-shape", "label": "Shape of the file", "value": "wide", "shown": "Wide · one row per subject, a column per variable", "dialog": "Tabular data"},
         {"note": "Of the 806 columns, keep the patient, the setting, the tests and the final diagnosis. The test results are codes (1 Confirmed, 2 Probable, 3 Not detected for qPCR), so they are keys; the 76 MAT titres are numbers."},
