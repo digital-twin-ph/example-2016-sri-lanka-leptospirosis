@@ -8,6 +8,7 @@
       "steps": [
         {"click": "#new-project", "label": "New project", "opens": "New project"},
         {"fill": "project-name-input", "label": "Name", "value": "Leptospirosis in Sri Lanka", "dialog": "New project"},
+        {"click": "label:has(input[name=\"project-target-new\"][value=\"publication\"])", "label": "Publication", "dialog": "New project"},
         {"click": "#project-create", "label": "Create project", "dialog": "New project"},
         {"fill": "workflow-name-edit", "view": "project", "label": "This workflow’s name — the question it answers", "value": "Which febrile patients had leptospirosis, by the study’s own definition?"},
         {"note": "1,734 febrile patients from eight hospitals in Sri Lanka, 2016 to 2019, one row per patient. Each was tested several ways: qPCR on up to five specimens, culture, and the microscopic agglutination test (MAT) against two panels of serovars, on an acute and a follow-up sample. The study’s own final diagnosis is in the last column."},
